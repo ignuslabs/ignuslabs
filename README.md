@@ -84,4 +84,4 @@ Roller Coaster Tycoon 3 was the first game I played at 6 years old. A family fri
   <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" alt="hadoop" />
 </p>
 
-> **Note:** Knowledgeable across these tools but not professional-level on all of them. Primary strengths are in **ML and data**, backed by deep experience with Python and its ecosystem along with relational databases.
+
